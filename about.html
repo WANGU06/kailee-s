@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Learn about Kailee's Joint - our story, passion for baking, and commitment to quality food in Village, Gaborone.">
+    <meta name="author" content="Kailee's Joint">
+    <title>About | Kailee's Joint</title>
+    <link rel="icon" href="logo_kailee.png" type="image/png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    
+       <!--Favicon-->
+    <link rel="shortcut icon" href="logo/logoo.png" type="image/x-icon">
+    <style>
+        /* About Page Hero with Background Image */
+        .about-page-hero {
+            padding: 140px 0 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(61,36,24,0.85) 0%, rgba(92,61,46,0.8) 100%),
+                        url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1600');
+            background-size: cover;
+            background-position: center;
+            color: var(--pure-white);
+        }
+        
+        .about-page-hero::before {
+            content: '✦';
+            position: absolute;
+            font-size: 200px;
+            opacity: 0.06;
+            bottom: -50px;
+            right: -50px;
+            color: var(--gold);
+            pointer-events: none;
+        }
+        
+        .about-page-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+        
+        .about-page-hero h1 span {
+            color: var(--gold);
+        }
+        
+        .about-page-hero p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .about-page-hero .breadcrumb {
+            background: transparent;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+        
+        .about-page-hero .breadcrumb-item a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        
+        .about-page-hero .breadcrumb-item.active {
+            color: var(--pure-white);
+            opacity: 0.7;
+        }
+        
+        @media (max-width: 768px) {
+            .about-page-hero {
+                padding: 100px 0 50px;
+            }
+            .about-page-hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo/logoo.png" alt="Kailee's Joint Logo" class="brand-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Hero with Background Image -->
+    <section class="about-page-hero">
+        <div class="container">
+            <h1>Our <span>Story</span></h1>
+            <p>From a simple dream to a beloved local food brand</p>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">About</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- About Story -->
+    <section class="about-story" style="padding: 80px 0;">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content" data-aos="fade-right">
+                    <h2>From a Dream to Your Plate</h2>
+                    <p>Kailee's Joint started from a simple dream. <strong>Wangu Kwena</strong> developed a love for baking and culinary work, and that interest slowly grew into a small business idea.</p>
+                    <p>Today the brand shares food and treats with customers in Village, Gaborone. The idea is still simple: <strong>make good food and keep people smiling.</strong></p>
+                    <p>Every dish is prepared with passion, using quality ingredients to ensure that each bite brings joy to our customers.</p>
+                    <a href="menu.html" class="btn-primary-custom mt-2">View Our Menu →</a>
+                </div>
+                <div class="about-image-wrapper" data-aos="fade-left">
+                    <img src="img/4.avif" alt="Fresh baked goods" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section style="padding: 60px 0; background: var(--pure-white);">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="100">
+                    <h3 style="font-size: 2.2rem; color: var(--terracotta); font-family: 'Playfair Display', serif;">2019</h3>
+                    <p style="color: var(--soft-text); font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;">Founded</p>
+                </div>
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="200">
+                    <h3 style="font-size: 2.2rem; color: var(--terracotta); font-family: 'Playfair Display', serif;">1,000+</h3>
+                    <p style="color: var(--soft-text); font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;">Happy Customers</p>
+                </div>
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="300">
+                    <h3 style="font-size: 2.2rem; color: var(--terracotta); font-family: 'Playfair Display', serif;">50+</h3>
+                    <p style="color: var(--soft-text); font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;">Delicious Dishes</p>
+                </div>
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="400">
+                    <h3 style="font-size: 2.2rem; color: var(--terracotta); font-family: 'Playfair Display', serif;">100%</h3>
+                    <p style="color: var(--soft-text); font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;">Made with Love</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values -->
+    <section style="padding: 80px 0; background: var(--cream);">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>What We Stand For</h2>
+                <p>Simple values that guide everything we do</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="value-card" style="background: var(--pure-white); padding: 30px; border-radius: 24px; text-align: center; transition: var(--transition);">
+                        <div class="value-icon" style="width: 70px; height: 70px; background: rgba(212,118,74,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.8rem; color: var(--terracotta);">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--deep-brown);">Made with Love</h3>
+                        <p style="color: var(--soft-text); font-size: 0.85rem;">Every dish is prepared with care and passion, using only the freshest ingredients.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="value-card" style="background: var(--pure-white); padding: 30px; border-radius: 24px; text-align: center; transition: var(--transition);">
+                        <div class="value-icon" style="width: 70px; height: 70px; background: rgba(212,118,74,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.8rem; color: var(--terracotta);">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--deep-brown);">Friendly Service</h3>
+                        <p style="color: var(--soft-text); font-size: 0.85rem;">We treat every customer like family, ensuring a warm and welcoming experience.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="value-card" style="background: var(--pure-white); padding: 30px; border-radius: 24px; text-align: center; transition: var(--transition);">
+                        <div class="value-icon" style="width: 70px; height: 70px; background: rgba(212,118,74,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.8rem; color: var(--terracotta);">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--deep-brown);">Quality Ingredients</h3>
+                        <p style="color: var(--soft-text); font-size: 0.85rem;">We use the best quality ingredients to create delicious, memorable meals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section style="padding: 80px 0; background: var(--pure-white);">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Meet the Team</h2>
+                <p>The passionate people behind Kailee's Joint</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div style="background: var(--cream); border-radius: 24px; overflow: hidden; text-align: center; transition: var(--transition);">
+                        <img src="img/chef.avif" alt="Wangu Kwena" style="width: 100%; height: 300px; object-fit: cover;">
+                        <div style="padding: 20px;">
+                            <h3 style="font-size: 1.2rem; margin-bottom: 5px; color: var(--deep-brown);">Wangu Kwena</h3>
+                            <p style="color: var(--terracotta); font-weight: 500; font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;">Founder & Head Chef</p>
+                            <p style="color: var(--soft-text); font-size: 0.85rem; font-style: italic;">"Good food is love made visible."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div style="background: var(--cream); border-radius: 24px; overflow: hidden; text-align: center; transition: var(--transition);">
+                        <img src="img/chef1.avif" alt="Team Member" style="width: 100%; height: 300px; object-fit: cover;">
+                        <div style="padding: 20px;">
+                            <h3 style="font-size: 1.2rem; margin-bottom: 5px; color: var(--deep-brown);">Amara Tshwene</h3>
+                            <p style="color: var(--terracotta); font-weight: 500; font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;">Pastry Chef</p>
+                            <p style="color: var(--soft-text); font-size: 0.85rem; font-style: italic;">"Every dessert tells a story of sweetness."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div style="background: var(--cream); border-radius: 24px; overflow: hidden; text-align: center; transition: var(--transition);">
+                        <img src="img/chef2.avif" alt="Team Member" style="width: 100%; height: 300px; object-fit: cover;">
+                        <div style="padding: 20px;">
+                            <h3 style="font-size: 1.2rem; margin-bottom: 5px; color: var(--deep-brown);">Kabelo Moloi</h3>
+                            <p style="color: var(--terracotta); font-weight: 500; font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;">Customer Service</p>
+                            <p style="color: var(--soft-text); font-size: 0.85rem; font-style: italic;">"A smile is the best ingredient."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="padding: 60px 0; background: var(--deep-brown); color: var(--pure-white); text-align: center;">
+        <div class="container" data-aos="zoom-in">
+            <h2 style="font-size: 2rem; margin-bottom: 1rem;">Ready to Taste the Love?</h2>
+            <p style="opacity: 0.8; max-width: 500px; margin: 0 auto 2rem;">Order today and experience the passion and flavor that makes Kailee's Joint special.</p>
+            <a href="contact.html" class="btn-gold">Order Now <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-brand">Kailee's <span>Joint</span></div>
+                    <p class="mb-0">Orders by phone, collection in person.</p>
+                    <p>Village, Gaborone</p>
+                </div>
+                <div class="col-lg-3">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="feedback.html">Feedback</a>
+                </div>
+                <div class="col-lg-3">
+                    <h4>Contact</h4>
+                    <a href="tel:+26773339999"><i class="fas fa-phone me-2"></i>+267 73339999</a>
+                    <a href="mailto:kwena.gw@gmail.com"><i class="fas fa-envelope me-2"></i>kwena.gw@gmail.com</a>
+                </div>
+                <div class="col-lg-2">
+                    <h4>Follow</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span data-current-year>2026</span> Kailee's Joint. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 50 });
+
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+
+        document.querySelector('[data-current-year]').textContent = new Date().getFullYear();
+
+        const currentPage = window.location.pathname.split('/').pop() || 'about.html';
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === currentPage) link.classList.add('active');
+        });
+    </script>
+</body>
+</html>

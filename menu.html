@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Explore our delicious menu at Kailee's Joint. Fresh homemade food and treats in Village, Gaborone.">
+    <meta name="author" content="Kailee's Joint">
+    <title>Menu | Kailee's Joint</title>
+    <link rel="icon" href="logo_kailee.png" type="image/png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    
+       <!--Favicon-->
+    <link rel="shortcut icon" href="logo/logoo.png" type="image/x-icon">
+
+    <style>
+        /* Menu Page Hero with Background Image */
+        .menu-page-hero {
+            padding: 140px 0 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(61,36,24,0.85) 0%, rgba(92,61,46,0.8) 100%),
+                        url('img/bg.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--pure-white);
+        }
+        
+        .menu-page-hero::before {
+            content: '✦';
+            position: absolute;
+            font-size: 200px;
+            opacity: 0.06;
+            bottom: -50px;
+            right: -50px;
+            color: var(--gold);
+            pointer-events: none;
+        }
+        
+        .menu-page-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+        
+        .menu-page-hero h1 span {
+            color: var(--gold);
+        }
+        
+        .menu-page-hero p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .menu-page-hero .breadcrumb {
+            background: transparent;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+        
+        .menu-page-hero .breadcrumb-item a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        
+        .menu-page-hero .breadcrumb-item.active {
+            color: var(--pure-white);
+            opacity: 0.7;
+        }
+        
+        @media (max-width: 768px) {
+            .menu-page-hero {
+                padding: 100px 0 50px;
+            }
+            .menu-page-hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo/logoo.png" alt="Kailee's Joint Logo" class="brand-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Hero with Background Image -->
+    <section class="menu-page-hero">
+        <div class="container">
+            <h1>Our <span>Menu</span></h1>
+            <p>Delicious homemade food made fresh daily</p>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Menu</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>What We Serve</h2>
+                <p>Fresh, tasty, and made with love</p>
+            </div>
+            <div class="menu-grid">
+                <!-- Item 1 -->
+                <div class="menu-item-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="img/5.avif" alt="Homemade Burger" class="menu-item-img">
+                    <div class="menu-item-body">
+                        <h3>Classic Beef Burger</h3>
+                        <p>Juicy beef patty with fresh lettuce, tomato, and our special sauce.</p>
+                        <span class="menu-item-price">P120</span>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="menu-item-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="img/6.avif" alt="Chicken Burger" class="menu-item-img">
+                    <div class="menu-item-body">
+                        <h3>Grilled Chicken Burger</h3>
+                        <p>Grilled chicken breast with fresh veggies and garlic aioli.</p>
+                        <span class="menu-item-price">P110</span>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="menu-item-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="img/7.avif" alt="Fresh Salad" class="menu-item-img">
+                    <div class="menu-item-body">
+                        <h3>Fresh Garden Salad</h3>
+                        <p>Crisp greens with cherry tomatoes, cucumber, and balsamic vinaigrette.</p>
+                        <span class="menu-item-price">P80</span>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="menu-item-card" data-aos="fade-up" data-aos-delay="400">
+                    <img src="img/8.avif" alt="Grilled Chicken" class="menu-item-img">
+                    <div class="menu-item-body">
+                        <h3>Grilled Chicken & Rice</h3>
+                        <p>Juicy grilled chicken served with seasoned rice and vegetables.</p>
+                        <span class="menu-item-price">P150</span>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="menu-item-card" data-aos="fade-up" data-aos-delay="500">
+                    <img src="img/9.avif" alt="Pancakes" class="menu-item-img">
+                    <div class="menu-item-body">
+                        <h3>Fluffy Pancakes</h3>
+                        <p>Golden pancakes served with syrup and fresh berries.</p>
+                        <span class="menu-item-price">P90</span>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="menu-item-card" data-aos="fade-up" data-aos-delay="600">
+                    <img src="img/10.avif" alt="Homemade Fries" class="menu-item-img">
+                    <div class="menu-item-body">
+                        <h3>Crispy Fries</h3>
+                        <p>Golden crispy fries with your choice of dipping sauce.</p>
+                        <span class="menu-item-price">P50</span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5" data-aos="fade-up">
+                <p class="text-muted">📞 Call <strong>+267 73339999</strong> to place your order</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-brand">Kailee's <span>Joint</span></div>
+                    <p class="mb-0">Orders by phone, collection in person.</p>
+                    <p>Village, Gaborone</p>
+                </div>
+                <div class="col-lg-3">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="feedback.html">Feedback</a>
+                </div>
+                <div class="col-lg-3">
+                    <h4>Contact</h4>
+                    <a href="tel:+26773339999"><i class="fas fa-phone me-2"></i>+267 73339999</a>
+                    <a href="mailto:kwena.gw@gmail.com"><i class="fas fa-envelope me-2"></i>kwena.gw@gmail.com</a>
+                </div>
+                <div class="col-lg-2">
+                    <h4>Follow</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span data-current-year>2026</span> Kailee's Joint. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 50 });
+
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+
+        document.querySelector('[data-current-year]').textContent = new Date().getFullYear();
+
+        const currentPage = window.location.pathname.split('/').pop() || 'menu.html';
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === currentPage) link.classList.add('active');
+        });
+    </script>
+</body>
+</html>
